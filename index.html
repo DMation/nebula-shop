@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEBULA — одежда и вещи из Китая | Poizon</title>
+  <meta name="description" content="NEBULA — одежда, обувь и аксессуары из Китая: Poizon, Taobao, 1688. Выкупаем напрямую, проверяем каждую вещь и доставляем за 10–14 дней. Демо-макет сайта.">
+  <meta name="theme-color" content="#07080D">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Unbounded:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+</head>
+<body>
+
+  <!-- Иконки: один набор line-иконок (lucide, stroke 1.5) -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 3h12l2 5v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8l2-5Z"/><path d="M4 8h16"/><path d="M15 12a3 3 0 0 1-6 0"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z"/><path d="m4 7 8 4 8-4"/><path d="M12 11v10"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 8V5a2 2 0 0 1 2-2h3"/><path d="M16 3h3a2 2 0 0 1 2 2v3"/><path d="M21 16v3a2 2 0 0 1-2 2h-3"/><path d="M8 21H5a2 2 0 0 1-2-2v-3"/><path d="M7 12h10"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 17V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/><path d="M14 9h3.2a1 1 0 0 1 .8.4l2.8 3.5a1 1 0 0 1 .2.6V16a1 1 0 0 1-1 1h-1"/><path d="M9 17h5"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+    <symbol id="i-return" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M5 3.5 19 10l-6.2 1.8L11 18 5 3.5Z"/></symbol>
+    <symbol id="i-package-check" viewBox="0 0 24 24"><path d="M12 3 4 7v10l8 4 8-4V7l-8-4Z"/><path d="m4 7 8 4 8-4"/><path d="M12 11v10"/><path d="m9 5 3 1.5L15 5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7L21 3Z"/><path d="m10 13 4.5-4.5"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5Z"/><path d="M9 21v-7h6v7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+  </svg>
+
+  <!-- Инфо-строка -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>Доставка по России 10–14 дней</span>
+      <span>Бесплатная доставка от 3 000 ₽</span>
+      <span class="topbar__extra">Промокод NEBULA10 — −10% на первый заказ</span>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="header" id="top">
+    <div class="container header__inner" data-glass="panel">
+      <a class="logo" href="#top" aria-label="NEBULA — наверх">
+        <img class="logo__mark" src="assets/nebula-mark.svg" alt="" width="36" height="36">
+        <span class="logo__text">NEBULA</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#how">Как заказать</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="searchJump" type="button" aria-label="Перейти к поиску по каталогу">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        </button>
+        <button class="cart-btn" id="cartOpen" type="button" aria-label="Открыть корзину" data-glass="button">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg>
+          <span class="cart-btn__label">Корзина</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="eyebrow">Poizon · Taobao · 1688</span>
+          <h1>Вещи из Китая<br>без переплат</h1>
+          <p class="hero__lead">NEBULA — одежда, обувь и гаджеты с Poizon, Taobao и 1688. Выкупаем напрямую, проверяем каждую вещь и привозим за 10–14 дней в любой город России.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--glass" href="#catalog" data-glass="button">Смотреть каталог <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <button class="btn btn--ghost js-open-find" type="button">Найти вещь под заказ</button>
+          </div>
+          <p class="hero__proof">4,9 из 5 · 2 400 заказов за 2025 год · демо-данные</p>
+        </div>
+
+        <div class="hero__stage">
+          <figure class="drop-card">
+            <div class="drop-card__art" data-art="sneaker" role="img" aria-label="Кроссовки «Air Flex»"></div>
+            <figcaption class="drop-card__meta">
+              <div class="drop-card__row">
+                <span class="drop-card__code">NEB-02 · Poizon</span>
+                <span class="drop-card__stock">−26%</span>
+              </div>
+              <div class="drop-card__row drop-card__row--main">
+                <span class="drop-card__name">Кроссовки «Air Flex»</span>
+                <span class="drop-card__prices"><strong>4 790 ₽</strong><s>6 490 ₽</s></span>
+              </div>
+            </figcaption>
+          </figure>
+          <ul class="stage__strip" aria-label="Условия доставки">
+            <li>CN → RU</li>
+            <li>10–14 дней</li>
+            <li>фото и видео</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="section catalog" id="catalog">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Каталог</span>
+            <h2>Свежий дроп</h2>
+          </div>
+          <label class="search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input type="search" id="searchInput" placeholder="Поиск: худи, наушники, лампа…" aria-label="Поиск по каталогу" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="tabs reveal" id="tabs" role="group" aria-label="Категории товаров" data-glass="tabs">
+          <button type="button" class="tab" data-filter="Все" aria-pressed="true">Все</button>
+          <button type="button" class="tab" data-filter="Одежда" aria-pressed="false">Одежда</button>
+          <button type="button" class="tab" data-filter="Обувь" aria-pressed="false">Обувь</button>
+          <button type="button" class="tab" data-filter="Гаджеты" aria-pressed="false">Гаджеты</button>
+          <button type="button" class="tab" data-filter="Аксессуары" aria-pressed="false">Аксессуары</button>
+          <button type="button" class="tab" data-filter="Красота" aria-pressed="false">Красота</button>
+          <button type="button" class="tab" data-filter="Дом" aria-pressed="false">Дом</button>
+        </div>
+
+        <div class="grid" id="productGrid" aria-live="polite"></div>
+
+        <div class="empty" id="emptyState" hidden>
+          <svg class="icon empty__icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <p><strong>Ничего не нашлось.</strong> Попробуй другой запрос или <button type="button" class="link-btn js-open-find">закажи вещь под заказ</button> — найдём и привезём.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section benefits" id="benefits">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Почему NEBULA</span>
+            <h2>Почему у нас заказывают</h2>
+          </div>
+        </div>
+        <div class="benefits__grid">
+          <article class="benefit reveal">
+            <svg class="icon benefit__icon" aria-hidden="true"><use href="#i-package"/></svg>
+            <h3>Прямо с Poizon</h3>
+            <p>Работаем с Poizon, Taobao и 1688 без посредников и лишних наценок — платишь только за вещь и доставку.</p>
+          </article>
+          <article class="benefit reveal">
+            <svg class="icon benefit__icon" aria-hidden="true"><use href="#i-scan"/></svg>
+            <h3>Проверяем каждую вещь</h3>
+            <p>Вскрываем посылку на складе и снимаем фото с видео. Брак и подделка просто не доедут до тебя.</p>
+          </article>
+          <article class="benefit reveal">
+            <svg class="icon benefit__icon" aria-hidden="true"><use href="#i-truck"/></svg>
+            <h3>Доставка 10–14 дней</h3>
+            <p>Отправляем удобной службой до двери или ПВЗ. Трек-номер присылаем в Telegram.</p>
+          </article>
+          <article class="benefit reveal">
+            <svg class="icon benefit__icon" aria-hidden="true"><use href="#i-return"/></svg>
+            <h3>Возврат и гарантия</h3>
+            <p>Не подошло или не понравилось? В течение 14 дней поможем с возвратом или обменом.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Как заказать -->
+    <section class="how" id="how">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Как заказать</span>
+            <h2>От корзины до двери — 4 шага</h2>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="step__top">
+              <span class="step__num">01</span>
+              <svg class="icon step__icon" aria-hidden="true"><use href="#i-pointer"/></svg>
+            </div>
+            <h3>Выбираешь</h3>
+            <p>Кидаешь в корзину всё, что зашло, или скидываешь ссылку с Poizon. Нет в каталоге — найдём.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__top">
+              <span class="step__num">02</span>
+              <svg class="icon step__icon" aria-hidden="true"><use href="#i-package-check"/></svg>
+            </div>
+            <h3>Выкупаем и проверяем</h3>
+            <p>Оформляем заказ, получаем на складе в Китае, вскрываем и снимаем фото и видео каждой вещи.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__top">
+              <span class="step__num">03</span>
+              <svg class="icon step__icon" aria-hidden="true"><use href="#i-send"/></svg>
+            </div>
+            <h3>Отправляем</h3>
+            <p>Собираем посылку и отправляем в Россию. Трек-номер присылаем в Telegram — можно следить онлайн.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__top">
+              <span class="step__num">04</span>
+              <svg class="icon step__icon" aria-hidden="true"><use href="#i-home"/></svg>
+            </div>
+            <h3>Забираешь</h3>
+            <p>Получаешь в пункте выдачи или дома. Не подошло — поможем с обменом или возвратом.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Промо-баннер -->
+    <section class="promo-section">
+      <div class="container">
+        <div class="promo reveal">
+          <div class="promo__text">
+            <span class="eyebrow eyebrow--ink">Под заказ</span>
+            <h2>Не нашёл нужное?<br>Найдём и привезём</h2>
+            <p>Скинь ссылку с Poizon, Taobao или 1688 — посчитаем цену с доставкой и выкупим. Бесплатно и без обязательств.</p>
+            <button class="btn btn--ink js-open-find" type="button">Оставить заявку <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+          <div class="parcel-tag" aria-hidden="true">
+            <div class="parcel-tag__head">
+              <span>NEBULA · под заказ</span>
+              <span>CN → RU</span>
+            </div>
+            <dl class="parcel-tag__rows">
+              <div><dt>Откуда</dt><dd>Poizon · Taobao · 1688</dd></div>
+              <div><dt>Срок</dt><dd>10–14 дней</dd></div>
+              <div><dt>Проверка</dt><dd>фото и видео</dd></div>
+            </dl>
+            <div class="parcel-tag__foot">
+              <span class="parcel-tag__stamp">бесплатно и без обязательств</span>
+              <span class="parcel-tag__barcode"></span>
+              <span class="parcel-tag__code">NEB · CUSTOM ORDER · 0001</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Отзывы</span>
+            <h2>Что говорят наши</h2>
+          </div>
+          <p class="section__note">Отзывы из Telegram-чата, имена изменены.<br>В демо-макете — примеры.</p>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review reveal">
+            <div class="review__top">
+              <span class="review__score" aria-label="Оценка 5 из 5">5,0</span>
+              <span class="review__tag">Худи «Cloud» · Poizon</span>
+            </div>
+            <blockquote><p>«Заказала худи — пришло один в один как на фото, качество огонь. Доставили за 11 дней в Казань, ещё и видео перед отправкой скинули».</p></blockquote>
+            <div class="review__author">
+              <span class="review__avatar" aria-hidden="true">А</span>
+              <div><strong>Алина</strong><span>19 лет, Казань</span></div>
+            </div>
+          </article>
+
+          <article class="review reveal">
+            <div class="review__top">
+              <span class="review__score" aria-label="Оценка 5 из 5">5,0</span>
+              <span class="review__tag">Наушники «Bass Pods»</span>
+            </div>
+            <blockquote><p>«Взял наушники и очки Y2K. Упаковано чётко, всё проверили при мне. Цены реально ниже, чем в ТЦ, а качество то же самое».</p></blockquote>
+            <div class="review__author">
+              <span class="review__avatar" aria-hidden="true">М</span>
+              <div><strong>Максим</strong><span>22 года, Москва</span></div>
+            </div>
+          </article>
+
+          <article class="review reveal">
+            <div class="review__top">
+              <span class="review__score" aria-label="Оценка 5 из 5">5,0</span>
+              <span class="review__tag">Лампа «Sunset»</span>
+            </div>
+            <blockquote><p>«Первый раз заказывала и переживала. Зря! Прислали видео перед отправкой, всё пришло целое и быстро. Лампа вообще топ для сторис».</p></blockquote>
+            <div class="review__author">
+              <span class="review__avatar" aria-hidden="true">Д</span>
+              <div><strong>Даша</strong><span>17 лет, Екатеринбург</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__intro reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Частые вопросы</h2>
+          <p>Не нашёл ответ? Напиши нам в Telegram <a href="#contacts">@nebula_shop</a> — отвечаем за пару минут.</p>
+          <button class="btn btn--ghost js-open-find" type="button">Задать свой вопрос</button>
+        </div>
+
+        <div class="faq__list reveal">
+          <details class="faq__item" name="faq" open>
+            <summary>Сколько идёт доставка?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__body">В среднем 10–14 дней с момента выкупа. В крупные города бывает быстрее. Трек-номер присылаем в Telegram, чтобы ты мог отслеживать посылку.</div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Вы работаете с Poizon?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__body">Да, Poizon — наш основной источник: одежда, обувь, аксессуары и гаджеты. Также выкупаем с Taobao и 1688. Присылай ссылку или скрин — проверим наличие и посчитаем цену с доставкой.</div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Нужна ли предоплата?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__body">Для товаров из каталога — предоплата 50%, остальное при получении. Для заказов под заказ — полная оплата после того, как согласуем цену и сроки.</div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>А если размер не подойдёт?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__body">Это ок. В течение 14 дней поможем обменять размер или оформить возврат. Вещь должна быть без следов использования, с бирками. В карточках есть размерная сетка, а если сомневаешься — подскажем в чате.</div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Можно заказать то, чего нет в каталоге?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__body">Да! Пришли ссылку с Poizon, Taobao или 1688 либо просто скрин — найдём эту вещь, посчитаем стоимость с доставкой и выкупим. Обычно ответ даём в течение 15 минут.</div>
+          </details>
+          <details class="faq__item" name="faq">
+            <summary>Как вы проверяете качество?<span class="faq__icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <div class="faq__body">Перед отправкой в Россию мы вскрываем посылку на складе: проверяем швы, комплектацию, работу электроники и снимаем фото с видео. Если что-то не так — решаем вопрос с продавцом до отправки.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="#top" aria-label="NEBULA — наверх">
+            <img class="logo__mark" src="assets/nebula-mark.svg" alt="" width="36" height="36">
+            <span class="logo__text">NEBULA</span>
+          </a>
+          <p>Одежда, обувь и вещи из Китая: Poizon, Taobao, 1688. Выкупаем, проверяем и доставляем по всей России — без переплат посредникам.</p>
+          <div class="socials">
+            <a href="#" aria-label="Telegram">Telegram</a>
+            <a href="#" aria-label="VK">VK</a>
+            <a href="#" aria-label="TikTok">TikTok</a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Покупателям</h4>
+          <a href="#catalog">Каталог</a>
+          <a href="#how">Как заказать</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#faq">Вопросы</a>
+        </div>
+
+        <div class="footer__col">
+          <h4>Контакты</h4>
+          <a href="https://t.me/" target="_blank" rel="noopener">@nebula_shop</a>
+          <a href="mailto:hello@nebula.example">hello@nebula.example</a>
+          <span>Ежедневно 10:00–22:00 (МСК)</span>
+        </div>
+
+        <div class="footer__sub">
+          <h4>Скидка 10% на первый заказ</h4>
+          <p>Подпишись на дропы — промокод NEBULA10 придёт на почту.</p>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" name="email" placeholder="Твой email" aria-label="Email для подписки" required>
+            <button class="btn btn--primary sub-form__btn" type="submit" aria-label="Подписаться"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 NEBULA. Демо-макет сайта.</span>
+        <span>Цены, товары и отзывы — примерные</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Затемнение под корзину -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Корзина -->
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Корзина" aria-hidden="true" data-glass="panel">
+    <div class="drawer__head">
+      <h3>Корзина <span class="drawer__count" id="drawerCount">0</span></h3>
+      <button class="icon-btn" id="cartClose" type="button" aria-label="Закрыть корзину"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+
+    <div class="drawer__ship" id="drawerShip" hidden>
+      <p id="shipText">До бесплатной доставки ещё 3 000 ₽</p>
+      <div class="progress"><span id="shipBar"></span></div>
+    </div>
+
+    <div class="drawer__items" id="cartItems"></div>
+
+    <div class="drawer__foot" id="drawerFoot" hidden>
+      <div class="drawer__total">
+        <span>Итого</span>
+        <strong id="cartTotal">0 ₽</strong>
+      </div>
+      <p class="drawer__note">Доставка рассчитывается при оформлении</p>
+      <button class="btn btn--primary btn--full" id="checkoutBtn" type="button">Оформить заказ</button>
+    </div>
+  </aside>
+
+  <!-- Модалка «Найти вещь» -->
+  <div class="modal" id="findModal" role="dialog" aria-modal="true" aria-labelledby="findTitle" aria-hidden="true">
+    <div class="modal__card" data-glass="panel">
+      <button class="icon-btn modal__close" type="button" data-close-find aria-label="Закрыть окно"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+
+      <div id="findFormWrap">
+        <span class="eyebrow">Под заказ</span>
+        <h3 id="findTitle">Найдём любую вещь из Китая</h3>
+        <p class="modal__lead">Оставь контакт и опиши, что ищешь — ссылку с Poizon, скрин или название. Посчитаем цену с доставкой и ответим в течение 15 минут.</p>
+        <form id="findForm">
+          <label for="findContact">Как с тобой связаться?</label>
+          <input type="text" id="findContact" name="contact" placeholder="@telegram или телефон" required>
+          <label for="findWish">Что нужно найти?</label>
+          <textarea id="findWish" name="wish" rows="3" placeholder="Например: кроссовки с Poizon, размер 42" required></textarea>
+          <button class="btn btn--primary btn--full" type="submit">Отправить заявку</button>
+        </form>
+      </div>
+
+      <div class="modal__success" id="findSuccess" hidden>
+        <span class="modal__check" aria-hidden="true"><svg class="icon"><use href="#i-check"/></svg></span>
+        <h3>Заявка отправлена</h3>
+        <p class="modal__lead">Свяжемся с тобой в течение 15 минут.<br><small>Это демо-макет — заявка никуда не отправлена.</small></p>
+        <button class="btn btn--ghost" type="button" data-close-find>Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Уведомления -->
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="vendor/liquid-glass.min.js"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
